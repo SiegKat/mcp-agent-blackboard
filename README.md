@@ -142,8 +142,3 @@ mcp-research-collective/
 ├── tests/                   # blackboard + connector + orchestrator + KB tests
 └── notebooks/demo.ipynb     # walkthrough with full blackboard state dump
 ```
-
----
-
-**Part of my GenAI portfolio:**
-[prompt-strategy-lab](../prompt-strategy-lab) · [rag-ablation-lab](../rag-ablation-lab) · [clinical-ai-tool-agent](../clinical-ai-tool-agent) · [mcp-research-collective](.)
