@@ -1,0 +1,18 @@
+{
+  "key": "faculty_senate.definition",
+  "what": [
+    "Elected body of faculty that represents the academic community in university governance",
+    "Advises and shares consent on academic policy, curriculum, standards, and faculty welfare",
+    "Deliberative forum that issues recommendations and resolutions to administration"
+  ],
+  "why": [
+    "Ensures academic decisions are not solely administrative",
+    "Improves legitimacy via shared governance and transparency",
+    "Aggregates distributed expertise from departments for better policy"
+  ],
+  "how": [
+    "Constitution and bylaws define powers and membership",
+    "Standing committees draft policy and review proposals",
+    "Agenda, minutes, and resolutions are published and tracked"
+  ]
+}

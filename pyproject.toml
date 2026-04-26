@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-research-collective"
+version = "0.1.0"
+description = "A multi-agent research system built on the Model Context Protocol (MCP), with a thread-safe blackboard for shared belief state and a Planner -> Research -> Reasoner orchestration pattern."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Thiago Abrante Da Costa" }]
+dependencies = [
+    "mcp[cli]>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "jupyterlab>=4.3"]
+
+[project.scripts]
+mcp-research-collective = "mcp_research_collective.mcp_server:serve"
+mcp-research-orchestrator = "mcp_research_collective.entrypoints.run_orchestrator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mcp_research_collective = ["kb/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
